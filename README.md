@@ -2,7 +2,7 @@
 
 A full-stack application for managing and visualizing scientific research projects and their metrics. Built with Ruby on Rails API backend and React frontend.
 
-Built by [Gabriella Garcia](https://github.com/gabsgarcia) during the Ada Tech bootcamp. More of my work: [portfolio](https://portfolio-gabigarcia.vercel.app).
+Built by [Gabriella Garcia](https://github.com/gabsgarcia) as a portfolio project: a Rails 7.1 JSON API with Devise and role-based access (admins see every project, researchers only their own), a React front end bundled with esbuild, and controller and model tests. More of my work: [portfolio](https://portfolio-gabigarcia.vercel.app).
 
 ## Features
 
