@@ -2,6 +2,8 @@
 
 A full-stack application for managing and visualizing scientific research projects and their metrics. Built with Ruby on Rails API backend and React frontend.
 
+Built by [Gabriella Garcia](https://github.com/gabsgarcia) as a portfolio project: a Rails 7.1 JSON API with Devise and role-based access (admins see every project, researchers only their own), a React front end bundled with esbuild, and controller and model tests. More of my work: [portfolio](https://portfolio-gabigarcia.vercel.app).
+
 ## Features
 
 - **Project Management**: Create, view, and manage research projects with detailed metadata
@@ -87,8 +89,8 @@ The application follows a modern full-stack architecture:
 
 1. Clone the repository
 ```bash
-git clone https://github.com/yourusername/research-dashboard.git
-cd research-dashboard
+git clone https://github.com/gabsgarcia/research_dashboard.git
+cd research_dashboard
 ```
 
 2. Install Ruby dependencies
